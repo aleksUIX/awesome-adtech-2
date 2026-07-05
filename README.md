@@ -85,6 +85,7 @@ Reference implementations, test harnesses, and production-ready stacks.
 - [Google OpenRTB Java SDK](https://github.com/google/openrtb) - Battle-tested OpenRTB protocol models in Java with JSON and Protobuf serializers.
 - [RTB4Free](https://github.com/RTB4FREE/RTB4FREE) - Open-source RTB bidder originally seeded for educational use.
 - [bsm/openrtb (Go)](https://github.com/bsm/openrtb) - Lean Go OpenRTB structs, useful for implementing bidders or fuzzers.
+- [rtblint](https://github.com/aleksUIX/rtblint) - Spec-first OpenRTB bid request validator and linter, version-aware across 2.0-3.0, with a browser tester and a Rust CLI for CI.
 - [Magnite SpringServe](https://www.springserve.com/) - Open ad server / SSP for CTV and video.
 - [Vapor](https://github.com/InteractiveAdvertisingBureau/openrtb) - Reference VAST parser for IAB.
 - [VAST Parser (jeremyrosen/vast-tools)](https://github.com/wptd/vast-tools) - Lightweight VAST parser libraries for various languages.
